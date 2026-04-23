@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Computing | Pro Mocks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+
+        <div id="selection-screen" class="screen active">
+            <div class="header-glow">
+                <h1>Cloud Computing</h1>
+                <p>Select a Mock Exam to begin</p>
+            </div>
+            <div class="set-grid">
+                <button class="set-btn" data-set="4">Mock Exam 1</button>
+                <button class="set-btn" data-set="3">Mock Exam 2</button>
+                <button class="set-btn" data-set="2">Mock Exam 3</button>
+                <button class="set-btn" data-set="1">Mock Exam 4</button>
+                <button class="set-btn" data-set="0">Mock Exam 5</button>
+            </div>
+        </div>
+
+        <div id="quiz-screen" class="screen hidden">
+            <header>
+                <div class="header-left">
+                    <h1 id="exam-title">Mock Exam</h1>
+                    <div class="progress" id="progress-text">0 / 30</div>
+                </div>
+                <div class="header-right">
+                    <div class="live-score">Score: <span id="live-score-val">0</span></div>
+                    <div class="timer" id="timer-display">60:00</div>
+                </div>
+            </header>
+
+            <main id="quiz-container">
+                <div class="progress-bar-container">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+                <h2 id="question-text">Loading question...</h2>
+                <div id="options-container" class="options-grid">
+                </div>
+                <div class="action-row">
+                    <button id="quit-btn" class="secondary-btn">Quit & Analyze</button>
+                    <button id="next-btn" class="primary-btn hidden">Next Question</button>
+                </div>
+            </main>
+        </div>
+
+        <div id="result-screen" class="screen hidden">
+            <div class="result-card">
+                <h2>Session Analytics</h2>
+                <p id="feedback-text" class="feedback">Processing results...</p>
+
+                <div class="analytics-grid">
+                    <div class="stat-card">
+                        <span class="stat-label">Final Score</span>
+                        <span class="stat-value highlight" id="final-score">0/30</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-label">Accuracy</span>
+                        <span class="stat-value" id="final-accuracy">0%</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-label">Time Taken</span>
+                        <span class="stat-value" id="final-time">00:00</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-label">Attempted</span>
+                        <span class="stat-value" id="final-attempted">0</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-label">Incorrect</span>
+                        <span class="stat-value error-text" id="final-incorrect">0</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-label">Skipped</span>
+                        <span class="stat-value" id="final-skipped">0</span>
+                    </div>
+                </div>
+
+                <button id="restart-btn" class="primary-btn">Back to Menu</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
