@@ -1,276 +1,276 @@
 window.dataJan2026 = {
     1: [
-        { 
-            q: "Which one of the following statements least aligns with the NIST defined essential characteristics of cloud computing?", 
-            options: ["On-demand self-service", "Rapid elasticity", "Guaranteed zero downtime for all services", "Measured service"], 
+        {
+            q: "Which one of the following statements least aligns with the NIST defined essential characteristics of cloud computing?",
+            options: ["On-demand self-service", "Rapid elasticity", "Guaranteed zero downtime for all services", "Measured service"],
             a: 2,
             description: "NIST lists on-demand self-service, resource pooling, rapid elasticity, measured service, and broad network access; it does not include any absolute downtime guarantee."
         },
-        { 
-            q: "A user accesses Google Docs through a web browser and collaborates in real-time with others. From the user's perspective, Google Docs is best classified as:", 
-            options: ["PaaS", "IaaS", "SaaS", "FaaS"], 
+        {
+            q: "A user accesses Google Docs through a web browser and collaborates in real-time with others. From the user's perspective, Google Docs is best classified as:",
+            options: ["PaaS", "IaaS", "SaaS", "FaaS"],
             a: 2,
             description: "Google Docs is a provider's application accessible via a web browser. The user never manages servers or runtime environments, making it a Software as a Service (SaaS) model."
         },
-        { 
-            q: "Which of the following is a public cloud platform in typical commercial cloud computing?", 
+        {
+            q: "Which of the following is a public cloud platform in typical commercial cloud computing?",
             options: [
-                "Windows Server with Hyper-V installed on an organization's on-premise hardware", 
-                "Google Cloud Platform services accessible over the public Internet", 
-                "A private OpenStack cloud running inside a company's own data center", 
+                "Windows Server with Hyper-V installed on an organization's on-premise hardware",
+                "Google Cloud Platform services accessible over the public Internet",
+                "A private OpenStack cloud running inside a company's own data center",
                 "VMware vSphere used for internal virtualization"
-            ], 
+            ],
             a: 1,
             description: "A public cloud platform is operated by a third-party provider and made available to users over the public Internet."
         },
-        { 
-            q: "Virtualization technology allows multiple virtual machines (VMs) to run on a single physical system. Which statement is the MOST accurate?", 
+        {
+            q: "Virtualization technology allows multiple virtual machines (VMs) to run on a single physical system. Which statement is the MOST accurate?",
             options: [
-                "Each VM always shares the same operating system kernel with the host OS", 
-                "Multiple VMs can run different operating systems on the same physical machine simultaneously", 
-                "Virtualization is only possible in cloud computing environments", 
+                "Each VM always shares the same operating system kernel with the host OS",
+                "Multiple VMs can run different operating systems on the same physical machine simultaneously",
+                "Virtualization is only possible in cloud computing environments",
                 "Virtualization prevents resource overcommitment on the host system"
-            ], 
+            ],
             a: 1,
             description: "Modern hypervisors allow multiple VMs with different OSs to share the same physical hardware. Virtualization pre-dates cloud, and resource overcommitment is a feature often used."
         },
-        { 
-            q: "A distributed system is typically preferred when the task is: (i) Data-intensive, (ii) Compute-intensive, (iii) Latency-sensitive but confined to a single machine.", 
-            options: ["Only (i)", "Only (ii)", "(i) and (ii)", "(i), (ii), and (iii)"], 
+        {
+            q: "A distributed system is typically preferred when the task is: (i) Data-intensive, (ii) Compute-intensive, (iii) Latency-sensitive but confined to a single machine.",
+            options: ["Only (i)", "Only (ii)", "(i) and (ii)", "(i), (ii), and (iii)"],
             a: 2,
             description: "Distributed systems shine when tasks are data-intensive and compute-intensive. Latency-sensitive tasks confined to a single machine may suffer from distribution overhead."
         },
-        { 
-            q: "The combination of Service-Oriented Architecture (SOA) and Cloud Computing led to a paradigm where almost any IT capability can be delivered as a network-accessible service, referred to as:", 
-            options: ["FTP", "SNTP", "XaaS", "FaaS"], 
+        {
+            q: "The combination of Service-Oriented Architecture (SOA) and Cloud Computing led to a paradigm where almost any IT capability can be delivered as a network-accessible service, referred to as:",
+            options: ["FTP", "SNTP", "XaaS", "FaaS"],
             a: 2,
             description: "XaaS stands for 'Anything/Everything as a Service', which is an umbrella term for delivering diverse IT services via the cloud."
         },
-        { 
-            q: "Which of the following statements about PaaS (Platform as a Service) are CORRECT? (i) Abstracts infrastructure, (ii) Provides integrated services like databases, (iii) Gives full root-level VM access, (iv) Supports rapid deployment.", 
-            options: ["(i), (ii), and (iv) only", "(ii) and (iii) only", "(i) and (iii) only", "(i), (ii), (iii), and (iv)"], 
+        {
+            q: "Which of the following statements about PaaS (Platform as a Service) are CORRECT? (i) Abstracts infrastructure, (ii) Provides integrated services like databases, (iii) Gives full root-level VM access, (iv) Supports rapid deployment.",
+            options: ["(i), (ii), and (iv) only", "(ii) and (iii) only", "(i) and (iii) only", "(i), (ii), (iii), and (iv)"],
             a: 0,
             description: "PaaS hides infrastructure details to enable rapid development. Full root-level access to underlying VMs is not typical in PaaS; that is closer to IaaS."
         },
-        { 
-            q: "In the context of virtualization, which statement best distinguishes a Type-1 (bare-metal) hypervisor from a Type-2 hypervisor?", 
+        {
+            q: "In the context of virtualization, which statement best distinguishes a Type-1 (bare-metal) hypervisor from a Type-2 hypervisor?",
             options: [
-                "Type-1 runs on top of an OS; Type-2 runs directly on hardware", 
-                "Type-1 typically gives lower virtualization overhead because it runs directly on hardware", 
-                "Type-2 can run multiple OSs; Type-1 cannot", 
+                "Type-1 runs on top of an OS; Type-2 runs directly on hardware",
+                "Type-1 typically gives lower virtualization overhead because it runs directly on hardware",
+                "Type-2 can run multiple OSs; Type-1 cannot",
                 "Type-1 is only used for desktop virtualization"
-            ], 
+            ],
             a: 1,
             description: "Type-1 runs directly on bare metal/hardware, typically resulting in lower overhead. Type-2 runs on top of a host OS."
         },
-        { 
-            q: "Which of the following is a valid example of Platform as a Service (PaaS)?", 
+        {
+            q: "Which of the following is a valid example of Platform as a Service (PaaS)?",
             options: [
-                "A server image you configure and manage yourself on a rented VM", 
-                "A managed relational database instance with automatic backups and scaling", 
-                "A virtual machine where you install your own operating system", 
+                "A server image you configure and manage yourself on a rented VM",
+                "A managed relational database instance with automatic backups and scaling",
+                "A virtual machine where you install your own operating system",
                 "A bare-metal server managed entirely by your organization"
-            ], 
+            ],
             a: 1,
             description: "A managed relational database is PaaS because the provider handles infrastructure and maintenance, allowing developers to focus on application logic."
         },
-        { 
-            q: "What is a distributed computer system consisting of interconnected stand-alone computers working together as an integrated resource, typically in close proximity?", 
-            options: ["Grid", "Cluster", "Cloud", "Node"], 
+        {
+            q: "What is a distributed computer system consisting of interconnected stand-alone computers working together as an integrated resource, typically in close proximity?",
+            options: ["Grid", "Cluster", "Cloud", "Node"],
             a: 1,
             description: "A cluster is a set of tightly-coupled computers working as a single system. Grids are more loosely coupled and geographically distributed."
         }
     ],
     2: [
-        { 
-            q: "Para-virtualization is best described as:", 
+        {
+            q: "Para-virtualization is best described as:",
             options: [
-                "Running an unmodified guest OS on top of a hypervisor with full CPU trapping.", 
-                "Modifying the guest OS to use hypervisor-aware interfaces for certain privileged operations.", 
-                "Emulating hardware in software so guests don't need any changes.", 
+                "Running an unmodified guest OS on top of a hypervisor with full CPU trapping.",
+                "Modifying the guest OS to use hypervisor-aware interfaces for certain privileged operations.",
+                "Emulating hardware in software so guests don't need any changes.",
                 "Running containers that share the host kernel."
-            ], 
+            ],
             a: 1,
             description: "Para-virtualization requires the guest OS to be modified to call hypervisor-friendly interfaces for privileged operations. This improves performance but requires specific OS changes."
         },
-        { 
-            q: "Which statement about a community cloud is MOST accurate?", 
+        {
+            q: "Which statement about a community cloud is MOST accurate?",
             options: [
-                "Owned and operated by a single organization for its exclusive use.", 
-                "Shared infrastructure among several organizations with similar compliance/regulatory needs.", 
-                "A public cloud account with extra IAM roles.", 
+                "Owned and operated by a single organization for its exclusive use.",
+                "Shared infrastructure among several organizations with similar compliance/regulatory needs.",
+                "A public cloud account with extra IAM roles.",
                 "Always the most cost-effective option for small startups."
-            ], 
+            ],
             a: 1,
             description: "A community cloud shares infrastructure among organizations with common concerns, such as regulatory or domain-specific requirements."
         },
-        { 
-            q: "When an organization considers using an outsourced private cloud, which of the following should be explicitly considered? (i) Network dependency and SLAS, (ii) Risks from multi-tenancy / co-residency, (iii) Legal/regulatory/compliance implications of where data is hosted.", 
-            options: ["Only (i)", "(i) and (ii) only", "(i) and (iii) only", "(i), (ii) and (iii)"], 
+        {
+            q: "When an organization considers using an outsourced private cloud, which of the following should be explicitly considered? (i) Network dependency and SLAS, (ii) Risks from multi-tenancy / co-residency, (iii) Legal/regulatory/compliance implications of where data is hosted.",
+            options: ["Only (i)", "(i) and (ii) only", "(i) and (iii) only", "(i), (ii) and (iii)"],
             a: 3,
             description: "Outsourcing a private cloud raises concerns regarding network reliability and SLAs, potential multi-tenancy risks even in hosted environments, and legal or compliance issues based on data location."
         },
-        { 
-            q: "When processing very large XML files in a memory-constrained environment with a need for explicit control over parsing flow, which XML parser API is MOST appropriate?", 
+        {
+            q: "When processing very large XML files in a memory-constrained environment with a need for explicit control over parsing flow, which XML parser API is MOST appropriate?",
             options: [
-                "DOM (loads the entire XML document into memory as a tree structure)", 
-                "SAX (push-based, event-driven parsing with minimal memory usage but limited control)", 
-                "StAX (pull-based, event-driven parsing offering low memory usage with explicit control)", 
+                "DOM (loads the entire XML document into memory as a tree structure)",
+                "SAX (push-based, event-driven parsing with minimal memory usage but limited control)",
+                "StAX (pull-based, event-driven parsing offering low memory usage with explicit control)",
                 "All are equally suitable depending on developer preference"
-            ], 
+            ],
             a: 2,
             description: "StAX is a pull-based, event-driven parser that allows applications to control the process while using significantly less memory than DOM and providing more flexible control than SAX."
         },
-        { 
-            q: "A hypervisor with hardware-assisted virtualization shows 40% CPU usage while VMs report only 15% utilization. What explains the 25% gap?", 
+        {
+            q: "A hypervisor with hardware-assisted virtualization shows 40% CPU usage while VMs report only 15% utilization. What explains the 25% gap?",
             options: [
-                "The hypervisor isn't using hardware extensions; it's relying on binary translation.", 
-                "Context switching, memory management, and I/O emulation overhead-normal in virtualized environments.", 
-                "Unmodified OS cannot fully utilize hardware virtualization.", 
+                "The hypervisor isn't using hardware extensions; it's relying on binary translation.",
+                "Context switching, memory management, and I/O emulation overhead-normal in virtualized environments.",
+                "Unmodified OS cannot fully utilize hardware virtualization.",
                 "This indicates efficient resource overcommitment."
-            ], 
+            ],
             a: 1,
             description: "Hardware-assisted virtualization reduces but doesn't eliminate hypervisor overhead. CPU cycles are consumed by context switching, shadow page tables, and device emulation that are not directly visible to guest OS metrics."
         },
-        { 
-            q: "Which statement clarifies 'Hypervisor,' 'Virtual Machine Monitor,' and 'Cluster Manager'?", 
+        {
+            q: "Which statement clarifies 'Hypervisor,' 'Virtual Machine Monitor,' and 'Cluster Manager'?",
             options: [
-                "All four terms are synonymous.", 
-                "Hypervisor and Virtual Machine Monitor are synonymous; Virtual Machine Manager adds orchestration; Cluster Manager manages physical machines.", 
-                "Hypervisor = Type 1 only; Virtual Machine Monitor = Type 2 only.", 
+                "All four terms are synonymous.",
+                "Hypervisor and Virtual Machine Monitor are synonymous; Virtual Machine Manager adds orchestration; Cluster Manager manages physical machines.",
+                "Hypervisor = Type 1 only; Virtual Machine Monitor = Type 2 only.",
                 "They refer to different layers in a multi-tier virtualization stack."
-            ], 
+            ],
             a: 1,
             description: "Hypervisor and VMM are interchangeable core terms. A Virtual Machine Manager implies additional provisioning/orchestration, while a Cluster Manager manages multiple physical machines rather than individual VMs."
         },
-        { 
-            q: "State True or False: Speed and flexibility are disadvantages of para-virtualization.", 
-            options: ["True", "False"], 
+        {
+            q: "State True or False: Speed and flexibility are disadvantages of para-virtualization.",
+            options: ["True", "False"],
             a: 0,
             description: "Para-virtualization requires guest OS modifications, which reduces flexibility because only modified systems can be used. Furthermore, performance gains depend on OS support, making speed less universally optimal."
         },
-        { 
-            q: "Which mechanism was specifically designed as a registry/discovery approach for web services?", 
-            options: ["SMS", "HTTP (as a generic transfer protocol)", "SMTP", "UDDI (Universal Description, Discovery, and Integration)"], 
+        {
+            q: "Which mechanism was specifically designed as a registry/discovery approach for web services?",
+            options: ["SMS", "HTTP (as a generic transfer protocol)", "SMTP", "UDDI (Universal Description, Discovery, and Integration)"],
             a: 3,
             description: "UDDI is the specific registry model and protocol designed for discovering web services, whereas HTTP and SMTP are primarily transport protocols."
         },
-        { 
-            q: "Which problems are effectively addressed by traditional web services? (i) Firewall transparency, (ii) Interoperability, (iii) Ultra-low-latency communication, (iv) Service discovery through UDDI.", 
-            options: ["Only (i) and (ii) are addressed", "(i), (ii), and (iv) are addressed; (iii) is NOT addressed", "Only (ii) is addressed", "All are addressed"], 
+        {
+            q: "Which problems are effectively addressed by traditional web services? (i) Firewall transparency, (ii) Interoperability, (iii) Ultra-low-latency communication, (iv) Service discovery through UDDI.",
+            options: ["Only (i) and (ii) are addressed", "(i), (ii), and (iv) are addressed; (iii) is NOT addressed", "Only (ii) is addressed", "All are addressed"],
             a: 1,
             description: "Traditional web services address firewall transparency, interoperability, and discovery, but they do not provide ultra-low-latency real-time communication because XML parsing and SOAP overhead introduce delays."
         },
-        { 
-            q: "Service-Oriented Architecture (SOA) models relationships primarily among which entities?", 
+        {
+            q: "Service-Oriented Architecture (SOA) models relationships primarily among which entities?",
             options: [
-                "Two entities (a service provider and a requestor) only", 
-                "Two entities (a service provider and a broker) only", 
-                "Three entities (a service provider, a service requestor, and a broker/registry)", 
+                "Two entities (a service provider and a requestor) only",
+                "Two entities (a service provider and a broker) only",
+                "Three entities (a service provider, a service requestor, and a broker/registry)",
                 "Three entities (a service provider, a service requestor, and a hypervisor)"
-            ], 
+            ],
             a: 2,
             description: "SOA primarily involves three entities: the service provider (implements/publishes), the service requestor (consumes), and the service broker (registry/mediator for discovery and binding)."
         }
     ],
     3: [
-        { 
-            q: "Which of the following is least likely to be specified in an operational cloud Service Level Agreement (SLA)?", 
+        {
+            q: "Which of the following is least likely to be specified in an operational cloud Service Level Agreement (SLA)?",
             options: [
-                "Recovery Time Objective (RTO)", 
-                "Exact encryption algorithm and key storage procedures", 
-                "Mean Time To Repair (MTTR) for incidents", 
+                "Recovery Time Objective (RTO)",
+                "Exact encryption algorithm and key storage procedures",
+                "Mean Time To Repair (MTTR) for incidents",
                 "Penalty / credit calculation for downtime"
-            ], 
+            ],
             a: 1,
             description: "SLAs describe service-level commitments like RTO and MTTR; low-level implementation details like exact encryption algorithms belong in security or operational documents instead."
         },
-        { 
-            q: "Which level is typically included in a multilevel cloud Service Level Agreement (SLA)?", 
+        {
+            q: "Which level is typically included in a multilevel cloud Service Level Agreement (SLA)?",
             options: [
-                "Corporate/provider-wide obligations", 
-                "Individual developer employment contracts", 
-                "Unrelated third-party agreements", 
+                "Corporate/provider-wide obligations",
+                "Individual developer employment contracts",
+                "Unrelated third-party agreements",
                 "Hardware vendor warranties"
-            ], 
+            ],
             a: 0,
             description: "A true multilevel SLA includes corporate/provider-wide obligations that define baseline commitments for all customers."
         },
-        { 
-            q: "In a three-tier multilevel SLA where corporate (95%), customer (98%), and service-level (99.9%) uptimes differ, which level is the provider legally bound to honor during a disruption?", 
+        {
+            q: "In a three-tier multilevel SLA where corporate (95%), customer (98%), and service-level (99.9%) uptimes differ, which level is the provider legally bound to honor during a disruption?",
             options: [
-                "Corporate-level SLA, as it's the broadest agreement", 
-                "Customer-level SLA, as it's the middle ground", 
-                "Service-level SLA, as it's the most specific agreement", 
+                "Corporate-level SLA, as it's the broadest agreement",
+                "Customer-level SLA, as it's the middle ground",
+                "Service-level SLA, as it's the most specific agreement",
                 "The provider can choose the lowest applicable SLA"
-            ], 
+            ],
             a: 2,
             description: "The service-level SLA is the most granular and specific to service delivery, making it the legally binding level in case of conflicts."
         },
-        { 
-            q: "Which combination of metrics is most commonly included in production cloud SLAs to measure availability and responsiveness?", 
+        {
+            q: "Which combination of metrics is most commonly included in production cloud SLAs to measure availability and responsiveness?",
             options: [
-                "Uptime percentage and mean time to respond (MTTR)", 
-                "Developer salary and uptime percentage", 
-                "IP address range and timezone of servers", 
+                "Uptime percentage and mean time to respond (MTTR)",
+                "Developer salary and uptime percentage",
+                "IP address range and timezone of servers",
                 "Source-code commit frequency and bug count"
-            ], 
+            ],
             a: 0,
             description: "Uptime (availability) and response/recovery metrics (MTTR) are standard for measuring SLA compliance."
         },
-        { 
-            q: "A cloud service is guaranteed to handle 10,000 requests/hour with 99.5% success. How many failed requests per hour are acceptable under the SLA?", 
-            options: ["5", "10", "50", "500"], 
+        {
+            q: "A cloud service is guaranteed to handle 10,000 requests/hour with 99.5% success. How many failed requests per hour are acceptable under the SLA?",
+            options: ["5", "10", "50", "500"],
             a: 2,
             description: "A 99.5% success rate implies a 0.5% failure rate. 0.5% of 10,000 is 50 requests."
         },
-        { 
-            q: "Which feature most clearly distinguishes parallel (analytic) databases from a single-node traditional RDBMS in cloud analytics?", 
+        {
+            q: "Which feature most clearly distinguishes parallel (analytic) databases from a single-node traditional RDBMS in cloud analytics?",
             options: [
-                "Support for SQL queries", 
-                "Multi-node parallel query execution with data partitioning", 
-                "Transaction rollback (ACID) support", 
+                "Support for SQL queries",
+                "Multi-node parallel query execution with data partitioning",
+                "Transaction rollback (ACID) support",
                 "Use of normalized schemas only"
-            ], 
+            ],
             a: 1,
             description: "Parallel analytic databases scale by executing queries across multiple nodes using data partitioning, such as shared-nothing architectures."
         },
-        { 
-            q: "For a real-time analytics pipeline requiring 1 million events/sec and sub-second latency, which architectural choice is LEAST suitable?", 
+        {
+            q: "For a real-time analytics pipeline requiring 1 million events/sec and sub-second latency, which architectural choice is LEAST suitable?",
             options: [
-                "Apache Kafka with Apache Flink for stream processing", 
-                "Google Cloud Dataflow with shuffling disabled", 
-                "AWS S3 with batch processing every 5 minutes", 
+                "Apache Kafka with Apache Flink for stream processing",
+                "Google Cloud Dataflow with shuffling disabled",
+                "AWS S3 with batch processing every 5 minutes",
                 "Azure Event Hubs with Structured Streaming"
-            ], 
+            ],
             a: 2,
             description: "Batch processing every 5 minutes introduces inherent latency that violates sub-second requirements."
         },
-        { 
-            q: "When designing a scalable pipeline to process many large video files in parallel, which storage choice is most suitable?", 
+        {
+            q: "When designing a scalable pipeline to process many large video files in parallel, which storage choice is most suitable?",
             options: [
-                "Managed relational DB (RDS/Aurora)", 
-                "Object storage with Hadoop/Spark connector (e.g., S3/GCS)", 
-                "Single-node block volume attached to a VM", 
+                "Managed relational DB (RDS/Aurora)",
+                "Object storage with Hadoop/Spark connector (e.g., S3/GCS)",
+                "Single-node block volume attached to a VM",
                 "A small in-memory cache only"
-            ], 
+            ],
             a: 1,
             description: "Object storage like S3 or GCS is specifically designed for large binary blobs and massive parallel processing."
         },
-        { 
-            q: "A MapReduce job runs out of disk space during the reduce phase merge. What is the most likely cause and solution?", 
+        {
+            q: "A MapReduce job runs out of disk space during the reduce phase merge. What is the most likely cause and solution?",
             options: [
-                "Inefficient mapper logic; rewrite the function", 
-                "The combiner phase didn't run; ensure it is explicitly configured", 
-                "The shuffle didn't deduplicate; increase reducers", 
+                "Inefficient mapper logic; rewrite the function",
+                "The combiner phase didn't run; ensure it is explicitly configured",
+                "The shuffle didn't deduplicate; increase reducers",
                 "Network bandwidth saturation; add more nodes"
-            ], 
+            ],
             a: 1,
             description: "Without a combiner to pre-aggregate data locally on mapper nodes, the volume of intermediate data can overwhelm reducers during the merge phase."
         },
-        { 
-            q: "In an OpenStack deployment, if a compute node supports 900 physical vCPUs and the overcommit ratio is 4.5:1, what is the total number of vCPUs that can be allocated?", 
-            options: ["4100", "4150", "4050", "4200"], 
+        {
+            q: "In an OpenStack deployment, if a compute node supports 900 physical vCPUs and the overcommit ratio is 4.5:1, what is the total number of vCPUs that can be allocated?",
+            options: ["4100", "4150", "4050", "4200"],
             a: 2,
             description: "Total allocatable vCPUs are calculated by multiplying physical vCPUs (900) by the overcommit ratio (4.5), resulting in 4,050."
         }
@@ -872,7 +872,116 @@ window.dataJan2026 = {
             description: "Workload migration is essential in hybrid models to keep sensitive data on-premise while 'bursting' into the public cloud for additional, scalable capacity during peak demand periods."
         }
     ],
-    10: [],
+    10: [
+        {
+            q: "Which issue is most critical when performing live VM migration across geographically distributed data centers?",
+            options: [
+                "Uniform CPU clock speed across hosts",
+                "High network latency and bandwidth variability between sites",
+                "Availability of local storage at the source host",
+                "Increasing the number of VM snapshots"
+            ],
+            a: 1,
+            description: "Live VM migration across distant data centers depends heavily on network performance. High latency and fluctuating bandwidth can slow memory state transfer, increase migration time, and risk service degradation. CPU clock differences are usually handled by hypervisors, and snapshots/storage are secondary. Network conditions are the dominant technical challenge in wide-area live migration."
+        },
+        {
+            q: "Which migration technique generally consumes the highest network bandwidth?",
+            options: [
+                "Cold migration",
+                "Pre-copy migration",
+                "Post-copy migration",
+                "Offline image transfer"
+            ],
+            a: 1,
+            description: "In pre-copy migration, memory pages are transferred multiple times while the VM is still running, especially pages that are frequently modified (dirty pages). This repeated transmission increases total network traffic. Cold migration transfers memory only once but with downtime, while post-copy avoids repeated full memory copying, making pre-copy the most bandwidth-intensive."
+        },
+        {
+            q: "Which factor most increases energy consumption during live migration in fog environments?",
+            options: [
+                "Small VM memory footprint",
+                "Short network distance between nodes",
+                "Frequent retransmission of dirty memory pages",
+                "Low CPU utilization on source host"
+            ],
+            a: 2,
+            description: "In live migration (especially pre-copy phases), memory pages that are repeatedly modified must be retransmitted multiple times. This increases network usage, CPU activity, and migration duration, all of which raise energy consumption. Smaller memory, shorter distance, or low CPU load would reduce energy use, not increase it."
+        },
+        {
+            q: "In container-based cloud environments, what is the primary role of Kubernetes?",
+            options: [
+                "To build container images from application source code",
+                "To provide low-level container runtime like Docker Engine",
+                "To orchestrate, schedule, scale, and manage containers across clusters",
+                "To replace virtual machines entirely"
+            ],
+            a: 2,
+            description: "Kubernetes is a container orchestration platform. It manages container deployment, scheduling, auto-scaling, self-healing, load balancing, and rolling updates across multiple nodes. It does not build images (Docker does), nor does it act as the container runtime itself. VMs can still exist underneath Kubernetes clusters."
+        },
+        {
+            q: "Which Docker component is responsible for handling build instructions defined in a Dockerfile?",
+            options: [
+                "Docker Hub",
+                "Docker CLI",
+                "Docker Daemon",
+                "Docker Registry"
+            ],
+            a: 2,
+            description: "When you run docker build, the Docker CLI sends the request to the Docker Daemon, which actually processes the Dockerfile instructions, builds layers, and creates the image. Registries only store images."
+        },
+        {
+            q: "Which Docker feature ensures that a container runs in isolation from the host system?",
+            options: [
+                "Hypervisor",
+                "Linux namespaces and cgroups",
+                "Virtual machine snapshots",
+                "Docker Swarm"
+            ],
+            a: 1,
+            description: "Docker uses Linux namespaces for process isolation and control groups (cgroups) for resource limits (CPU, memory). This provides lightweight isolation without full virtualization."
+        },
+        {
+            q: "Statement 1: Docker volumes persist data even if a container is deleted. Statement 2: Data stored inside a container’s writable layer remains safe after the container is removed.",
+            options: [
+                "Only statement 1 is true",
+                "Only statement 2 is true",
+                "Both statements are true",
+                "Both statements are false"
+            ],
+            a: 0,
+            description: "Docker volumes are managed outside the container’s lifecycle, so their data persists even if the container is removed. However, the container’s writable layer is deleted along with the container, meaning any data stored only there is lost."
+        },
+        {
+            q: "In Docker, __________ is responsible for creating and managing containers on the host system.",
+            options: [
+                "Docker Hub",
+                "Docker Engine",
+                "Kubernetes",
+                "Dockerfile"
+            ],
+            a: 1,
+            description: "Docker Engine is the core runtime that builds, runs, and manages containers on a host machine. Docker Hub stores images, Kubernetes handles orchestration, and a Dockerfile only contains build instructions."
+        },
+        {
+            q: "If a VM has 64 GB memory and the migration channel supports 8 MB/sec, what is the total migration time and downtime for non-live VM migration?",
+            options: [
+                "1 hour, 1 hour",
+                "2 hours, 2 hours",
+                "2.5 hours, 2.5 hours",
+                "3 hours, 3 hours"
+            ],
+            a: 1,
+            description: "(64 * 1024 MB) / 8 MB/sec = 8192 seconds ≈ 2.27 hours ≈ 2 hours."
+        },
+        {
+            q: "Containers require a full guest operating system to run.",
+            options: [
+                "True",
+                "False"
+            ],
+            a: 1,
+            description: "Containers share the host OS kernel and do not require a full guest operating system like virtual machines. This makes them lightweight and faster to start."
+        }
+    ],
     11: [
         {
             q: "Which characteristic most distinguishes Dew computing from Edge computing?",
@@ -980,5 +1089,116 @@ window.dataJan2026 = {
             description: "Amazon Redshift is the managed data warehousing solution from AWS, optimized for large-scale analytics and complex queries using a distributed architecture."
         }
     ],
-    12: []
+    12: [
+        {
+            q: "MCC helps mobile devices by: 1. Extending storage capacity, 2. Supporting heavy data analytics, 3. Removing wireless communication delays completely, 4. Enabling scalable resource usage",
+            options: [
+                "1, 2, and 4 only",
+                "1 and 3 only",
+                "2 and 3 only",
+                "All of the above"
+            ],
+            a: 0,
+            description: "Cloud resources extend storage (1), allow heavy computation (2), and provide scalable services (4). MCC does not completely remove communication delay (3)."
+        },
+        {
+            q: "Which type of data is primarily handled in Spatial Cloud Computing systems?",
+            options: [
+                "Text logs",
+                "Financial transactions",
+                "Geospatial data (coordinates, maps, satellite imagery)",
+                "Email messages"
+            ],
+            a: 2,
+            description: "Spatial cloud computing focuses on geospatial data, such as GIS layers, GPS coordinates, remote sensing imagery, and spatial databases."
+        },
+        {
+            q: "Which application domain most benefits from Spatial Cloud Computing?",
+            options: [
+                "Online gaming leaderboards",
+                "Weather forecasting and disaster management",
+                "Social media messaging",
+                "Office document editing"
+            ],
+            a: 1,
+            description: "Spatial cloud systems support large-scale geospatial analytics, useful in weather modeling, disaster monitoring, smart cities, and environmental analysis."
+        },
+        {
+            q: "In Cyber-Physical Systems (CPS), real-time feedback between sensors and actuators is essential for:",
+            options: [
+                "Data archiving",
+                "Closed-loop control",
+                "Static data analysis",
+                "Batch processing"
+            ],
+            a: 1,
+            description: "Cyber-Physical Systems tightly integrate sensing, computation, and actuation. Sensors collect data from the physical world, computation processes it, and actuators respond — forming a closed-loop control system, which is a core principle of CPS."
+        },
+        {
+            q: "A _________ is a trace generated by a moving object in geographical space, usually represented by a series of chronologically ordered points.",
+            options: [
+                "Time series",
+                "Road map",
+                "Spatial trajectory",
+                "Spatial crowdsourcing"
+            ],
+            a: 2,
+            description: "A spatial trajectory represents the path followed by a moving object (vehicle, person, animal, etc.) in geographic space over time. It is typically modeled as a sequence of time-ordered spatial coordinates (x, y, t), making it fundamental in GIS, transportation analytics, and mobility modeling."
+        },
+        {
+            q: "Smart health monitoring systems where wearable sensors collect data, nearby gateways preprocess it, and cloud servers perform long-term analytics represent which paradigm?",
+            options: [
+                "Edge computing only",
+                "IoT without cloud support",
+                "Cloud–Fog–Edge integrated IoHT architecture",
+                "Centralized cloud computing"
+            ],
+            a: 2,
+            description: "Wearable sensors collect health data at the IoHT/edge layer, nearby gateways or smartphones handle fog-level preprocessing, and cloud servers perform long-term storage and AI-based analytics. Since computation is distributed across edge, fog, and cloud, this forms a multi-layer Cloud–Fog–Edge IoHT architecture."
+        },
+        {
+            q: "In V2V communication, the primary objective is:",
+            options: [
+                "Providing internet access to vehicles",
+                "Exchanging safety-critical information such as speed, position, and braking",
+                "Supporting infotainment systems",
+                "Uploading vehicle data to cloud storage"
+            ],
+            a: 1,
+            description: "V2V focuses on direct vehicle-to-vehicle safety messaging (speed, heading, braking, lane changes) to prevent collisions. It is not meant for entertainment or internet access."
+        },
+        {
+            q: "Which technology is most commonly associated with low-latency V2X safety messaging?",
+            options: [
+                "Bluetooth",
+                "Wi-Fi (802.11n home Wi-Fi)",
+                "DSRC / IEEE 802.11p",
+                "NFC"
+            ],
+            a: 2,
+            description: "DSRC (802.11p) is designed for vehicular environments with low latency and high mobility, making it suitable for real-time safety communication."
+        },
+        {
+            q: "A major benefit of real-time mobility analytics in urban transport systems is:",
+            options: [
+                "Eliminating the need for traffic laws",
+                "Dynamic traffic signal optimization based on live vehicle density",
+                "Reducing vehicle manufacturing costs",
+                "Preventing all road accidents"
+            ],
+            a: 1,
+            description: "Real-time analytics uses live data from sensors, cameras, and GPS to adapt traffic signals and routes dynamically, reducing congestion and delays."
+        },
+        {
+            q: "Which of the following is a key advantage of 5G eMBB over 4G LTE?",
+            options: [
+                "Lower latency for critical control applications",
+                "Extremely high data rates and improved bandwidth efficiency",
+                "Infinite network coverage",
+                "Eliminates need for base stations"
+            ],
+            a: 1,
+            description: "eMBB (Enhanced Mobile Broadband) enhances mobile broadband by providing higher throughput, better bandwidth utilization, and more uniform data rates, enabling applications like 8K video and AR/VR streaming."
+        }
+    ]
 };
