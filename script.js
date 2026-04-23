@@ -8,7 +8,9 @@ const questionText = document.getElementById('question-text');
 const optionsContainer = document.getElementById('options-container');
 const descBox = document.getElementById('description-box');
 
+const submitBtn = document.getElementById('submit-btn'); // NEW: Submit Button
 const nextBtn = document.getElementById('next-btn');
+const skipBtn = document.getElementById('skip-btn');
 const quitBtn = document.getElementById('quit-btn');
 const restartBtn = document.getElementById('restart-btn');
 
@@ -29,9 +31,10 @@ const errorLogContainer = document.getElementById('error-log-container');
 const wrongLog = document.getElementById('wrong-log');
 
 // --- Application State ---
-let isMockMode = true; // true = Timed Mock, false = Untimed Practice
+let isMockMode = true; 
 let currentSet = [];
 let currentQuestionIndex = 0;
+let currentSelection = null; // Tracks the user's selected option before submitting
 let score = 0, attempted = 0, incorrect = 0;
 let errorLogData = [];
 
@@ -41,7 +44,6 @@ const TOTAL_TIME = 3600; // 60 minutes
 let timeRemaining = TOTAL_TIME;
 
 // --- Data Preparation for Full Mocks ---
-// Assumes flat 'quizData' array exists from data.js
 const mockSets = [];
 const QUESTIONS_PER_SET = 30;
 if (typeof quizData !== 'undefined') {
@@ -51,7 +53,6 @@ if (typeof quizData !== 'undefined') {
 }
 
 // --- Event Listeners ---
-// Start Mock Exam
 document.querySelectorAll('.mock-btn').forEach(btn => {
     btn.addEventListener('click', (e) => {
         const setIndex = parseInt(e.target.dataset.set);
@@ -59,7 +60,6 @@ document.querySelectorAll('.mock-btn').forEach(btn => {
     });
 });
 
-// Start Week-wise Practice
 document.getElementById('start-practice-btn').addEventListener('click', () => {
     const term = document.getElementById('term-selector').value;
     const week = document.getElementById('week-selector').value;
@@ -85,7 +85,25 @@ restartBtn.addEventListener('click', () => {
     clearInterval(timerInterval);
     switchScreen(homeScreen);
 });
+
+// Submit Answer Logic
+submitBtn.addEventListener('click', () => {
+    if (currentSelection === null) return; // Do nothing if nothing is selected
+    evaluateAnswer();
+});
+
+// Next Button Logic
 nextBtn.addEventListener('click', () => {
+    currentQuestionIndex++;
+    if (currentQuestionIndex < currentSet.length) {
+        loadQuestion();
+    } else {
+        showResults();
+    }
+});
+
+// Skip Button Logic
+skipBtn.addEventListener('click', () => {
     currentQuestionIndex++;
     if (currentQuestionIndex < currentSet.length) {
         loadQuestion();
@@ -121,13 +139,11 @@ function startSession(questionData, title, modeIsMock) {
     currentSet = questionData;
     currentQuestionIndex = 0;
     
-    // Reset Trackers
     score = 0; attempted = 0; incorrect = 0;
     errorLogData = [];
     liveScoreVal.innerText = score;
     examTitle.innerText = title;
     
-    // UI Resets
     descBox.classList.add('hidden');
     errorLogContainer.classList.add('hidden');
     timerDisplay.classList.remove('warning');
@@ -162,12 +178,17 @@ function startTimer() {
 }
 
 function loadQuestion() {
+    // Reset Buttons: Hide Next/Submit, Show Skip
     nextBtn.classList.add('hidden');
+    submitBtn.classList.add('hidden');
+    submitBtn.disabled = true;
+    skipBtn.classList.remove('hidden');
+    
+    currentSelection = null; // Reset selection state
     descBox.classList.add('hidden');
     optionsContainer.innerHTML = ''; 
     
     const currentQ = currentSet[currentQuestionIndex];
-    // Map data format dynamically (handles both formats: .correctIndex or .a)
     const questionString = currentQ.question || currentQ.q;
     questionText.innerText = `Q${currentQuestionIndex + 1}. ${questionString}`;
     
@@ -180,51 +201,69 @@ function loadQuestion() {
         button.innerText = option;
         button.classList.add('option-btn');
         button.dataset.index = index;
-        button.addEventListener('click', selectAnswer);
+        button.addEventListener('click', (e) => selectOption(e, index));
         optionsContainer.appendChild(button);
     });
 }
 
-function selectAnswer(e) {
-    const selectedButton = e.target;
-    const selectedIndex = parseInt(selectedButton.dataset.index);
-    const currentQ = currentSet[currentQuestionIndex];
+function selectOption(e, index) {
+    const allButtons = Array.from(optionsContainer.children);
     
-    // Account for both data.js (.correctIndex) and data_jan2025.js (.a)
+    // Remove 'selected' class from all options
+    allButtons.forEach(btn => btn.classList.remove('selected'));
+    
+    // Add 'selected' class to clicked option
+    e.target.classList.add('selected');
+    currentSelection = index; // Store the user's choice
+
+    // Reveal and enable the Submit button
+    submitBtn.classList.remove('hidden');
+    submitBtn.disabled = false;
+}
+
+function evaluateAnswer() {
+    const currentQ = currentSet[currentQuestionIndex];
     const correctIndex = currentQ.correctIndex !== undefined ? currentQ.correctIndex : currentQ.a;
     const allButtons = optionsContainer.children;
+    const selectedButton = allButtons[currentSelection];
 
     attempted++;
 
-    if (selectedIndex === correctIndex) {
+    // Remove the selection outline
+    selectedButton.classList.remove('selected');
+
+    if (currentSelection === correctIndex) {
         selectedButton.classList.add('correct');
         score++;
         liveScoreVal.innerText = score;
     } else {
         selectedButton.classList.add('incorrect');
         incorrect++;
-        allButtons[correctIndex].classList.add('correct'); // Show correct in yellow
+        allButtons[correctIndex].classList.add('correct'); // Highlight the correct one
         
-        // Log error if in practice mode
+        // Log to error log if Practice Mode
         if (!isMockMode) {
             errorLogData.push({
                 q: currentQ.question || currentQ.q,
-                userA: currentQ.options[selectedIndex],
+                userA: currentQ.options[currentSelection],
                 corrA: currentQ.options[correctIndex]
             });
         }
     }
 
-    // Disable all options
+    // Disable all options so they can't be clicked again
     Array.from(allButtons).forEach(btn => btn.disabled = true);
 
-    // Show Description if in Practice Mode
+    // Swap buttons: Hide Submit/Skip, Show Next
+    submitBtn.classList.add('hidden');
+    skipBtn.classList.add('hidden');
+    nextBtn.classList.remove('hidden');
+
+    // Show explanation if in Practice mode
     if (!isMockMode && currentQ.description) {
         descBox.innerHTML = `<strong>Explanation:</strong> ${currentQ.description}`;
         descBox.classList.remove('hidden');
     }
-
-    nextBtn.classList.remove('hidden');
 }
 
 function showResults() {
@@ -232,10 +271,9 @@ function showResults() {
     switchScreen(resultScreen);
     
     const timeSpentSeconds = TOTAL_TIME - timeRemaining;
-    const skipped = currentSet.length - attempted;
+    const skipped = currentSet.length - attempted; 
     const accuracy = attempted > 0 ? Math.round((score / attempted) * 100) : 0;
 
-    // Analytics Grid
     finalScore.innerText = `${score}/${currentSet.length}`;
     finalAccuracy.innerText = `${accuracy}%`;
     finalTime.innerText = isMockMode ? formatTime(timeSpentSeconds) : "N/A";
@@ -243,7 +281,6 @@ function showResults() {
     finalIncorrect.innerText = incorrect;
     finalSkipped.innerText = skipped;
     
-    // Build Error Log if in Practice Mode
     if (!isMockMode && errorLogData.length > 0) {
         errorLogContainer.classList.remove('hidden');
         wrongLog.innerHTML = errorLogData.map(log => `
@@ -257,7 +294,6 @@ function showResults() {
         errorLogContainer.classList.add('hidden');
     }
     
-    // Dynamic Feedback
     if (isMockMode && timeRemaining <= 0) {
         feedbackText.innerText = "Time's up! Here is your final report.";
     } else if (score === currentSet.length) {
